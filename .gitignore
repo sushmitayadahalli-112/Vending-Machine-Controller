@@ -1,0 +1,25 @@
+# Compiled simulation executables and temporary build artifacts
+*.vvp
+*.vcd.tmp
+xsim.dir/
+.Xil/
+*.jou
+*.pb
+*.wdb
+*.str
+webtalk*
+xelab.log
+xvlog.log
+xsim.log
+xsim_*.backup.jou
+xsim_*.backup.log
+*.backup.*
+xvlog.pb
+xelab.pb
+
+# OS and Editor temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+.vscode/
